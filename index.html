@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafaela Teixeira Massoterapia | Spa Boutique em Lages - SC</title>
+  <meta name="description" content="Rafaela Teixeira Massoterapia em Lages - SC. Protocolos personalizados de massagem relaxante, terapêutica, drenagem linfática, pedras quentes e ventosaterapia. Agende seu horário pelo WhatsApp.">
+  <meta name="keywords" content="massoterapia Lages SC, massagem relaxante Lages, drenagem linfática Lages, massagem terapêutica Lages, pedras quentes Lages, ventosaterapia Lages, Rafaela Teixeira Massoterapia">
+  <meta name="author" content="Rafaela Teixeira Massoterapia">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Rafaela Teixeira Massoterapia | Lages - SC">
+  <meta property="og:description" content="Seu momento de cuidado, relaxamento e renovação. Conheça nossos protocolos de massoterapia e pacotes exclusivos em Lages - SC.">
+  <meta property="og:image" content="assets/hero-spa.jpg">
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JSON-LD LocalBusiness SEO -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HealthAndBeautyBusiness",
+      "name": "Rafaela Teixeira Massoterapia",
+      "description": "Protocolos personalizados de massoterapia relaxante, terapêutica e drenagem linfática em Lages - SC.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[INSERIR RUA E NÚMERO]",
+        "addressLocality": "Lages",
+        "addressRegion": "SC",
+        "postalCode": "[INSERIR CEP]",
+        "addressCountry": "BR"
+      },
+      "priceRange": "R$ 40 - R$ 950",
+      "telephone": "+55-49-99804-1839",
+      "areaServed": "Lages - SC"
+    }
+  </script>
+</head>
+<body>
+
+  <!-- 1. NAVBAR FIXA MINIMALISTA -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#inicio" class="brand" aria-label="Rafaela Teixeira Massoterapia - Início">
+        <span class="monogram" aria-hidden="true">RT</span>
+        <span class="brand-text">
+          <span class="brand-name">Rafaela Teixeira</span>
+          <span class="brand-sub">— MASSOTERAPIA —</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#massagens">Massagens</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary btn-pill js-whatsapp" data-message="Olá, Rafaela! Vim pelo site e gostaria de agendar uma sessão.">
+          <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2a9.97 9.97 0 0 0-8.65 14.94L2 22l5.2-1.36A9.97 9.97 0 1 0 12.03 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.82-3.01-.2-.31a8.21 8.21 0 1 1 7.05 3.84h-.1Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+          Agendar Sessão
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile Overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav-links" aria-label="Navegação mobile">
+        <a href="#inicio" class="mobile-link">Início</a>
+        <a href="#massagens" class="mobile-link">Massagens</a>
+        <a href="#pacotes" class="mobile-link">Pacotes</a>
+        <a href="#sobre" class="mobile-link">Sobre</a>
+        <a href="#localizacao" class="mobile-link">Localização</a>
+      </nav>
+      <a href="#" class="btn btn-primary btn-pill js-whatsapp mobile-cta" data-message="Olá, Rafaela! Vim pelo site e gostaria de agendar uma sessão.">
+        <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2a9.97 9.97 0 0 0-8.65 14.94L2 22l5.2-1.36A9.97 9.97 0 1 0 12.03 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.82-3.01-.2-.31a8.21 8.21 0 1 1 7.05 3.84h-.1Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+        Agendar Sessão via WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 2. HERO SECTION -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">LAGES &bull; SANTA CATARINA</p>
+          <h1 class="hero-title">
+            Seu momento de cuidado, <em>relaxamento</em> e renovação.
+          </h1>
+          <p class="hero-subtitle">
+            Protocolos personalizados de massoterapia relaxante, terapêutica e drenagem linfática em um ambiente pensado para desacelerar sua rotina e restaurar o equilíbrio do corpo.
+          </p>
+          <div class="hero-ctas">
+            <a href="#" class="btn btn-primary btn-pill js-whatsapp" data-message="Olá, Rafaela! Vim pelo site e gostaria de agendar meu horário.">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2a9.97 9.97 0 0 0-8.65 14.94L2 22l5.2-1.36A9.97 9.97 0 1 0 12.03 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.82-3.01-.2-.31a8.21 8.21 0 1 1 7.05 3.84h-.1Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+              Agendar meu horário
+            </a>
+            <a href="#massagens" class="btn btn-outline btn-pill">
+              Ver catálogo e valores <span aria-hidden="true">&darr;</span>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>Atendimento com hora marcada</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>Protocolos individuais</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="arch-frame">
+            <div class="arch-border" aria-hidden="true"></div>
+            <img
+              src="assets/hero-spa.jpg"
+              alt="Ambiente editorial de spa boutique com toalha enrolada, flor branca, vela acesa e pedras quentes em tons bege e dourado"
+              class="arch-image"
+              loading="eager"
+            >
+          </div>
+          <!-- Detalhe botânico sutil -->
+          <svg class="botanical-accent" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M60 110C60 72 82 40 108 18" stroke="#A68246" stroke-width="1" stroke-linecap="round"/>
+            <path d="M60 88C46 78 36 62 34 44C50 48 60 62 60 88Z" stroke="#A68246" stroke-width="1"/>
+            <path d="M74 62C88 54 98 44 104 32C88 34 76 46 74 62Z" stroke="#A68246" stroke-width="1"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CATÁLOGO DE MASSAGENS (SESSÕES AVULSAS) -->
+    <section class="section section-light" id="massagens">
+      <div class="container">
+        <div class="section-header reveal">
+          <!-- Ícone Flor de Lótus em linha dourada -->
+          <svg class="lotus-icon" viewBox="0 0 64 40" fill="none" aria-hidden="true">
+            <path d="M32 6C26 14 25 24 32 32C39 24 38 14 32 6Z" stroke="#A68246" stroke-width="1.25" stroke-linejoin="round"/>
+            <path d="M32 32C22 28 16 20 16 11C23 13 28 21 32 32Z" stroke="#A68246" stroke-width="1.25" stroke-linejoin="round"/>
+            <path d="M32 32C42 28 48 20 48 11C41 13 36 21 32 32Z" stroke="#A68246" stroke-width="1.25" stroke-linejoin="round"/>
+            <path d="M32 32C19 32 9 27 5 19C13 19 22 24 32 32Z" stroke="#A68246" stroke-width="1.25" stroke-linejoin="round"/>
+            <path d="M32 32C45 32 55 27 59 19C51 19 42 24 32 32Z" stroke="#A68246" stroke-width="1.25" stroke-linejoin="round"/>
+            <line x1="18" y1="36" x2="46" y2="36" stroke="#A68246" stroke-width="1" stroke-linecap="round"/>
+          </svg>
+          <p class="eyebrow">SESSÕES AVULSAS</p>
+          <h2 class="section-title">Massagens</h2>
+          <p class="section-desc">
+            Escolha a técnica ideal para o que o seu corpo precisa hoje. Valores transparentes e agendamento direto pelo WhatsApp.
+          </p>
+        </div>
+
+        <!-- Filtro minimalista em abas -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filtrar massagens por categoria">
+          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">Todas</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="relaxamento">Relaxamento</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="terapeuticas">Terapêuticas &amp; Dores</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="drenagem">Drenagem &amp; Facial</button>
+        </div>
+
+        <!-- Lista / Grid de 9 serviços oficiais -->
+        <div class="services-grid" id="servicesGrid">
+
+          <!-- 1. Massagem Facial -->
+          <article class="service-card reveal" data-categories="drenagem relaxamento">
+            <div class="service-top">
+              <h3 class="service-name">Massagem Facial</h3>
+              <span class="service-price">R$ 40,00</span>
+            </div>
+            <p class="service-desc">Relaxamento facial, estímulo da circulação e sensação de bem-estar.</p>
+            <div class="service-footer">
+              <span class="service-duration">Cuidado facial</span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Massagem Facial (R$ 40,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Drenagem Linfática – Corpo Inteiro -->
+          <article class="service-card reveal" data-categories="drenagem">
+            <div class="service-top">
+              <h3 class="service-name">Drenagem Linfática &ndash; Corpo Inteiro</h3>
+              <span class="service-price">R$ 120,00</span>
+            </div>
+            <p class="service-desc">Auxilia na redução de retenção de líquidos, melhora da circulação e sensação de leveza.</p>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                60 minutos
+              </span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Drenagem Linfática – Corpo Inteiro (60 min – R$ 120,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Drenagem Linfática – 2 Regiões -->
+          <article class="service-card reveal" data-categories="drenagem">
+            <div class="service-top">
+              <h3 class="service-name">Drenagem Linfática &ndash; 2 Regiões</h3>
+              <span class="service-price">R$ 50,00</span>
+            </div>
+            <p class="service-desc">Atendimento direcionado para áreas específicas.</p>
+            <div class="service-footer">
+              <span class="service-duration">Áreas específicas</span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Drenagem Linfática – 2 Regiões (R$ 50,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Liberação Miofascial com Ventosa -->
+          <article class="service-card reveal" data-categories="terapeuticas">
+            <div class="service-top">
+              <h3 class="service-name">Liberação Miofascial com Ventosa</h3>
+              <span class="service-price">R$ 90,00</span>
+            </div>
+            <p class="service-desc">Técnica voltada para aliviar tensões musculares, melhorar a mobilidade e reduzir desconfortos.</p>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                50 minutos
+              </span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Liberação Miofascial com Ventosa (50 min – R$ 90,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Massagem com Pedras Quentes -->
+          <article class="service-card reveal" data-categories="relaxamento">
+            <div class="service-top">
+              <h3 class="service-name">Massagem com Pedras Quentes</h3>
+              <span class="service-price">R$ 120,00</span>
+            </div>
+            <p class="service-desc">O calor das pedras promove relaxamento profundo e alívio das tensões.</p>
+            <div class="service-footer">
+              <span class="service-duration">Relaxamento profundo</span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Massagem com Pedras Quentes (R$ 120,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Massagem Relaxante com Pedras -->
+          <article class="service-card reveal" data-categories="relaxamento">
+            <div class="service-top">
+              <h3 class="service-name">Massagem Relaxante com Pedras</h3>
+              <span class="service-price">R$ 90,00</span>
+            </div>
+            <p class="service-desc">Movimentos suaves combinados ao calor terapêutico das pedras.</p>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                50 minutos
+              </span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Massagem Relaxante com Pedras (50 min – R$ 90,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. Massagem Relaxante com Ventosa -->
+          <article class="service-card reveal" data-categories="relaxamento terapeuticas">
+            <div class="service-top">
+              <h3 class="service-name">Massagem Relaxante com Ventosa</h3>
+              <span class="service-price">R$ 100,00</span>
+            </div>
+            <p class="service-desc">Relaxamento muscular associado aos benefícios da ventosaterapia.</p>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                50 minutos
+              </span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Massagem Relaxante com Ventosa (50 min – R$ 100,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 8. Reflexologia Podal -->
+          <article class="service-card reveal" data-categories="relaxamento terapeuticas">
+            <div class="service-top">
+              <h3 class="service-name">Reflexologia Podal</h3>
+              <span class="service-price">R$ 50,00</span>
+            </div>
+            <p class="service-desc">Estimulação de pontos específicos dos pés para promover equilíbrio e bem-estar.</p>
+            <div class="service-footer">
+              <span class="service-duration">Equilíbrio &amp; bem-estar</span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Reflexologia Podal (R$ 50,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 9. Massagem Terapêutica -->
+          <article class="service-card reveal" data-categories="terapeuticas">
+            <div class="service-top">
+              <h3 class="service-name">Massagem Terapêutica</h3>
+              <span class="service-price">R$ 130,00</span>
+            </div>
+            <p class="service-desc">Indicada para dores musculares, tensões e limitações de movimento.</p>
+            <div class="service-footer">
+              <span class="service-duration">
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                75 minutos
+              </span>
+              <a href="#" class="service-link js-whatsapp" data-message="Olá, Rafaela! Gostaria de agendar uma sessão de Massagem Terapêutica (75 min – R$ 130,00).">
+                Agendar <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PACOTES ESPECIAIS (COM DESCONTO PROGRESSIVO) -->
+    <section class="section section-sand" id="pacotes">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">CUIDADO CONTÍNUO</p>
+          <h2 class="section-title">Pacotes Especiais</h2>
+          <p class="section-desc">
+            Condições exclusivas com desconto progressivo para manter o bem-estar e os resultados terapêuticos na sua rotina.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- Bloco A: Pacotes Relaxantes -->
+          <div class="package-card reveal">
+            <div class="package-header">
+              <span class="package-tag">PACOTES RELAXANTES</span>
+              <h3 class="package-title">Pacotes Relaxantes</h3>
+              <p class="package-subtitle">Com Pedras Quentes ou Ventosaterapia</p>
+            </div>
+
+            <ul class="package-list" aria-label="Opções de Pacotes Relaxantes">
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote Relaxante de 2 Sessões (R$ 170,00).">
+                  <span class="pkg-sessions">2 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 170,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote Relaxante de 3 Sessões (R$ 249,00).">
+                  <span class="pkg-sessions">3 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 249,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote Relaxante de 4 Sessões (R$ 319,00).">
+                  <span class="pkg-sessions">4 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 319,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote Relaxante de 5 Sessões (R$ 389,00).">
+                  <span class="pkg-sessions">5 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 389,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote Relaxante de 6 Sessões (R$ 459,00).">
+                  <span class="pkg-sessions">6 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 459,00</span>
+                </a>
+              </li>
+            </ul>
+
+            <p class="package-benefit">
+              &ldquo;Reduz o estresse, melhora a circulação, alivia tensões musculares e proporciona uma sensação profunda de bem-estar.&rdquo;
+            </p>
+
+            <a href="#" class="btn btn-primary btn-pill btn-full js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher um Pacote Relaxante (com Pedras Quentes ou Ventosaterapia).">
+              Escolher Pacote Relaxante
+            </a>
+          </div>
+
+          <!-- Bloco B: Pacotes de Drenagem Linfática -->
+          <div class="package-card reveal reveal-delay">
+            <div class="package-header">
+              <span class="package-tag">TRATAMENTO CONTÍNUO</span>
+              <h3 class="package-title">Pacotes de Drenagem Linfática</h3>
+              <p class="package-subtitle">Escolha entre Duas Regiões ou Corpo Inteiro</p>
+            </div>
+
+            <!-- Abas internas -->
+            <div class="inner-tabs" role="tablist" aria-label="Modalidade de Drenagem Linfática">
+              <button class="inner-tab active" role="tab" aria-selected="true" data-pkg-tab="duas-regioes">Duas Regiões</button>
+              <button class="inner-tab" role="tab" aria-selected="false" data-pkg-tab="corpo-inteiro">Corpo Inteiro</button>
+            </div>
+
+            <!-- Lista Duas Regiões -->
+            <ul class="package-list active" id="pkg-duas-regioes" aria-label="Pacotes de Drenagem Duas Regiões">
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Duas Regiões) – 4 Sessões (R$ 180,00).">
+                  <span class="pkg-sessions">4 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 180,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Duas Regiões) – 6 Sessões (R$ 260,00).">
+                  <span class="pkg-sessions">6 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 260,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Duas Regiões) – 8 Sessões (R$ 320,00).">
+                  <span class="pkg-sessions">8 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 320,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Duas Regiões) – 10 Sessões (R$ 380,00).">
+                  <span class="pkg-sessions">10 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 380,00</span>
+                </a>
+              </li>
+            </ul>
+
+            <!-- Lista Corpo Inteiro -->
+            <ul class="package-list" id="pkg-corpo-inteiro" hidden aria-label="Pacotes de Drenagem Corpo Inteiro">
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Corpo Inteiro) – 4 Sessões (R$ 430,00).">
+                  <span class="pkg-sessions">4 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 430,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Corpo Inteiro) – 6 Sessões (R$ 620,00).">
+                  <span class="pkg-sessions">6 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 620,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Corpo Inteiro) – 8 Sessões (R$ 800,00).">
+                  <span class="pkg-sessions">8 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 800,00</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="package-row js-whatsapp" data-message="Olá, Rafaela! Gostaria de escolher o Pacote de Drenagem Linfática (Corpo Inteiro) – 10 Sessões (R$ 950,00).">
+                  <span class="pkg-sessions">10 Sessões</span>
+                  <span class="pkg-dots" aria-hidden="true"></span>
+                  <span class="pkg-price">R$ 950,00</span>
+                </a>
+              </li>
+            </ul>
+
+            <p class="package-benefit">
+              Ideal para resultados progressivos na redução de inchaço, melhora da circulação e sensação contínua de leveza.
+            </p>
+
+            <a href="#" class="btn btn-primary btn-pill btn-full js-whatsapp" id="drenagemCta" data-message="Olá, Rafaela! Gostaria de escolher um Pacote de Drenagem Linfática.">
+              Escolher Pacote de Drenagem
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SOBRE RAFAELA TEIXEIRA -->
+    <section class="section section-light" id="sobre">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder">
+              <span class="monogram-large" aria-hidden="true">RT</span>
+              <span class="placeholder-label">Foto Retrato Profissional<br>Rafaela Teixeira (4:5)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal reveal-delay">
+          <p class="eyebrow">SOBRE A PROFISSIONAL</p>
+          <h2 class="section-title align-left">Cuidado individualizado em cada toque</h2>
+          <div class="divider-gold"></div>
+          <p class="about-text">
+            [INSERIR HISTÓRIA, FORMAÇÃO E CERTIFICAÇÕES DA RAFAELA TEIXEIRA &mdash; Ex: Especialista em técnicas terapêuticas e relaxantes em Lages, unindo conhecimento anatômico e acolhimento para oferecer um atendimento exclusivo e sem pressa.]
+          </p>
+          <p class="about-text">
+            Cada atendimento é pensado de forma única, respeitando o momento, a sensibilidade e as necessidades do seu corpo para promover alívio real e bem-estar duradouro.
+          </p>
+
+          <ul class="about-seals" aria-label="Diferenciais do atendimento">
+            <li>
+              <svg class="seal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M12 21c-4.5-3.5-8-7.5-8-11.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 8 3.5c0 4-3.5 8-8 11.5Z"/></svg>
+              <span>Atendimento Personalizado</span>
+            </li>
+            <li>
+              <svg class="seal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M12 3v18M5 8c2.5 0 4.5 2 4.5 4.5S7.5 17 5 17M19 8c-2.5 0-4.5 2-4.5 4.5S16.5 17 19 17"/></svg>
+              <span>Ambiente Climatizado e Sensorial</span>
+            </li>
+            <li>
+              <svg class="seal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>Hora Marcada</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EXPERIÊNCIA, GALERIA, DEPOIMENTOS & VALE-PRESENTE -->
+    <section class="section section-light section-bordered-top" id="experiencia">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">O ESPAÇO &amp; EXPERIÊNCIAS</p>
+          <h2 class="section-title">Um refúgio pensado para desacelerar</h2>
+        </div>
+
+        <!-- Galeria do Espaço -->
+        <div class="gallery-grid reveal">
+          <div class="gallery-main gallery-placeholder-large">
+            <span class="monogram-large" aria-hidden="true">RT</span>
+            <span>[INSERIR FOTO PRINCIPAL DO ESPAÇO DE ATENDIMENTO]</span>
+          </div>
+          <div class="gallery-side">
+            <div class="gallery-placeholder">
+              <span>[INSERIR FOTOS DO ESPAÇO QUANDO DISPONÍVEIS]</span>
+            </div>
+            <div class="testimonial-card">
+              <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="testimonial-text">
+                [INSERIR DEPOIMENTOS REAIS &mdash; Ex: Um atendimento impecável do início ao fim. Saio sempre renovada, leve e sem dores nas costas.]
+              </p>
+              <span class="testimonial-author">&mdash; Cliente de Lages, SC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner Vale-Presente -->
+        <div class="gift-banner reveal">
+          <div class="gift-content">
+            <p class="eyebrow">VALE-PRESENTE</p>
+            <h3 class="gift-title">Presenteie alguém especial com um momento de cuidado e renovação.</h3>
+            <p class="gift-desc">
+              Disponível para sessões avulsas ou pacotes personalizados, com apresentação elegante.
+            </p>
+          </div>
+          <a href="#" class="btn btn-primary btn-pill js-whatsapp" data-message="Olá, Rafaela! Gostaria de solicitar um Vale-Presente de massoterapia.">
+            Solicitar Vale-Presente
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LOCALIZAÇÃO E ATENDIMENTO -->
+    <section class="section section-sand" id="localizacao">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">VENHA NOS VISITAR</p>
+          <h2 class="section-title">Localização &amp; Atendimento</h2>
+        </div>
+
+        <div class="location-card reveal">
+          <div class="location-grid">
+            <div class="location-item">
+              <div class="location-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </div>
+              <div>
+                <h3>Endereço</h3>
+                <p>[INSERIR RUA E NÚMERO] &ndash; Bairro [INSERIR BAIRRO]<br>Lages - SC &ndash; CEP [INSERIR CEP]</p>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <div class="location-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div>
+                <h3>Horário de Atendimento</h3>
+                <p>[INSERIR DIAS E HORÁRIOS &mdash; Ex: Segunda a Sexta, das 08h às 19h | Sábados com hora marcada]</p>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <div class="location-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.03 2a9.97 9.97 0 0 0-8.65 14.94L2 22l5.2-1.36A9.97 9.97 0 1 0 12.03 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.82-3.01-.2-.31a8.21 8.21 0 1 1 7.05 3.84h-.1Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+              </div>
+              <div>
+                <h3>Contato</h3>
+                <p>
+                  WhatsApp: <a href="#" class="inline-link inline-wa js-whatsapp" data-message="Olá, Rafaela! Gostaria de mais informações sobre os atendimentos."><svg class="icon-wa-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2a9.97 9.97 0 0 0-8.65 14.94L2 22l5.2-1.36A9.97 9.97 0 1 0 12.03 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.82-3.01-.2-.31a8.21 8.21 0 1 1 7.05 3.84h-.1Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>(49) 99804-1839</a><br>
+                  Instagram: <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="inline-link">@[INSERIR INSTAGRAM]</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Lages+SC" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-pill">
+              Abrir no Google Maps &rarr;
+            </a>
+            <a href="#" class="btn btn-primary btn-pill js-whatsapp" data-message="Olá, Rafaela! Vim pelo site e gostaria de agendar uma sessão.">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.03 2a9.97 9.97 0 0 0-8.65 14.94L2 22l5.2-1.36A9.97 9.97 0 1 0 12.03 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.82-3.01-.2-.31a8.21 8.21 0 1 1 7.05 3.84h-.1Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></svg>
+              Agendar pelo WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="monogram monogram-footer" aria-hidden="true">RT</span>
+        <div>
+          <p class="footer-name">Rafaela Teixeira</p>
+          <p class="footer-sub">&mdash; MASSOTERAPIA &mdash;</p>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="#inicio">Início</a>
+        <a href="#massagens">Massagens</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <p class="footer-location">Lages &bull; Santa Catarina</p>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Rafaela Teixeira Massoterapia. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <a
+    href="#"
+    class="whatsapp-float js-whatsapp"
+    data-message="Olá, Rafaela! Vim pelo site e gostaria de agendar uma sessão."
+    aria-label="Agendar sessão pelo WhatsApp"
+    title="Agendar pelo WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2a9.97 9.97 0 0 0-8.65 14.94L2 22l5.2-1.36A9.97 9.97 0 1 0 12.03 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.81.82-3.01-.2-.31a8.21 8.21 0 1 1 7.05 3.84h-.1Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.65 4.2 3.71.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.57.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
